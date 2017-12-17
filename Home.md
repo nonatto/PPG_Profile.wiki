@@ -1,1 +1,3 @@
-Welcome to the PPG_Profile wiki!
+Página inicial para acesso à documentação do sistema PPG Profile.
+
+[Cadastro de Instituição](#)
