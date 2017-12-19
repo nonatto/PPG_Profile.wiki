@@ -8,3 +8,8 @@ Página inicial para acesso à documentação do sistema PPG Profile.
 * [Cadastro de Professor](https://github.com/nonatto/PPG_Profile/wiki/Cadastro-de-Professor)
 * [Cadastro de Aluno](https://github.com/nonatto/PPG_Profile/wiki/Cadastro-de-Aluno)
 * [Cadastro de Defesa](https://github.com/nonatto/PPG_Profile/wiki/Cadastro-de-Defesa)
+
+Permissões de acesso:
+* O aluno não terá acesso ao sistema, sendo apenas um objeto no sistema.
+* O professor terá acesso às interfaces: Login, Cadastro de Instituição, Cadastro de Departamento, Cadastro de Curso, Cadastro de Aluno, Cadastro de Defesa.
+* O Administrador terá os mesmos acessos que o professor além de acesso às interfaces: Administração e Cadastro de Professor.
